@@ -4,17 +4,12 @@
 
 ## نصب
 
-ریپو خصوصیه، برای همین سرور با یه کلید مخصوص خودش (Deploy key) فقط اجازه‌ی خوندن همین ریپو رو می‌گیره.
-
 1. توی تنظیمات DNS، دامنه یا زیردامنه رو به آی‌پی سرور وصل کن (رکورد A).
-2. فایل `get.sh` رو توی گیت‌هاب باز کن، **Raw** رو بزن و آدرس صفحه‌ای که باز شد رو کپی کن.
-3. روی سرور (Ubuntu یا Debian) بزن:
+2. روی سرور (Ubuntu یا Debian) این رو با دامنه‌ی خودت بزن:
 
 ```
-curl -fsSL 'آدرسی که کپی کردی' -o get.sh && sudo bash get.sh app.example.com
+curl -fsSL https://raw.githubusercontent.com/DenTeeR/app-download-site/main/get.sh | sudo bash -s app.example.com
 ```
-
-4. اسکریپت یه کلید نشون می‌ده. توی [این صفحه](https://github.com/DenTeeR/app-download-site/settings/keys/new) اضافه‌ش کن (بدون Allow write access) و Enter رو بزن.
 
 آپدیت‌های بعدی: `sudo appsite update`
 
@@ -55,7 +50,7 @@ sudo appsite update     # آپدیت خود سایت از گیت‌هاب
 
 - `/var/lib/appsite`: لیست برنامه‌ها، متن‌ها، آیکون‌ها و رمز. از این پوشه بکاپ بگیر.
 - `/opt/appsite`: خود برنامه. چیدمان سایت توی `template.html` و رنگ‌های پایه بالای `assets/app.css`.
-- `/opt/appsite-src` و `/etc/appsite`: نسخه‌ی گرفته‌شده از گیت‌هاب و کلید سرور.
+- `/opt/appsite-src`: نسخه‌ی گرفته‌شده از گیت‌هاب، برای آپدیت.
 - `/var/www/appsite`: چیزی که کاربر می‌بینه. خودکار ساخته می‌شه.
 
 ## تست
