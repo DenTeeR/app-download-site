@@ -1,0 +1,127 @@
+{
+  "site": {},
+  "apps": [
+    {
+      "id": "v2rayng",
+      "platform": "android",
+      "name": "v2rayNG",
+      "icon": "v2rayng.webp",
+      "github": "2dust/v2rayNG",
+      "pick": [
+        "^v2rayNG_.*_universal\\.apk$",
+        "universal.*\\.apk$"
+      ],
+      "skip": "fdroid",
+      "lite": "^v2rayNG_.*_arm64-v8a\\.apk$",
+      "mirror": true,
+      "fits": "یونیورسال، برای همه‌ی پردازنده‌ها",
+      "guide": [
+        "دکمه‌ی دانلود رو بزن و صبر کن فایل کامل بیاد.",
+        "فایل رو از پوشه‌ی Download باز کن.",
+        "اگه گوشی گفت اجازه‌ی نصب نداری، Settings رو بزن و همون‌جا اجازه‌ی نصب از این مرورگر رو روشن کن.",
+        "برگرد و Install رو بزن."
+      ]
+    },
+    {
+      "id": "happ-android",
+      "platform": "android",
+      "name": "Happ",
+      "icon": "happ.webp",
+      "github": "Happ-proxy/happ-android",
+      "pick": [
+        "universal.*\\.apk$",
+        "^Happ\\.apk$",
+        "^Happ[^/]*\\.apk$"
+      ],
+      "skip": "beta|arm|x86|tv",
+      "mirror": false,
+      "stores": [
+        {
+          "label": "گوگل‌پلی",
+          "url": "https://play.google.com/store/apps/details?id=com.happproxy"
+        }
+      ],
+      "guide": [
+        "اگه گوگل‌پلی داری، از همون‌جا نصب کن؛ خودش هم به‌روز می‌شه.",
+        "اگه نداری، فایل APK رو دانلود و از پوشه‌ی Download بازش کن.",
+        "اگه گوشی اجازه‌ی نصب خواست، روشنش کن و Install رو بزن."
+      ]
+    },
+    {
+      "id": "streisand",
+      "platform": "ios",
+      "name": "Streisand",
+      "icon": "streisand.webp",
+      "store": {
+        "label": "اپ استور",
+        "url": "https://apps.apple.com/app/streisand/id6450534064"
+      },
+      "guide": [
+        "دکمه رو بزن تا صفحه‌ی برنامه توی اپ استور باز بشه و Get رو بزن.",
+        "اگه نوشت این برنامه توی کشور تو نیست، با یه اپل‌آیدی کشور دیگه وارد اپ استور شو. اپ استور ایران وجود نداره."
+      ]
+    },
+    {
+      "id": "happ-ios",
+      "platform": "ios",
+      "name": "Happ",
+      "icon": "happ.webp",
+      "store": {
+        "label": "اپ استور",
+        "url": "https://apps.apple.com/app/id6504287215"
+      },
+      "guide": [
+        "دکمه رو بزن تا صفحه‌ی برنامه توی اپ استور باز بشه و Get رو بزن.",
+        "اگه نوشت این برنامه توی کشور تو نیست، با یه اپل‌آیدی کشور دیگه وارد اپ استور شو. اپ استور ایران وجود نداره."
+      ]
+    },
+    {
+      "id": "hiddify",
+      "platform": "windows",
+      "name": "Hiddify",
+      "icon": "hiddify.webp",
+      "github": "hiddify/hiddify-app",
+      "pick": [
+        "^Hiddify-Windows-Setup-x64\\.exe$"
+      ],
+      "mirror": true,
+      "fits": "ویندوز ۶۴ بیتی",
+      "guide": [
+        "فایل رو دانلود و اجرا کن.",
+        "مرحله‌ها رو با Next جلو برو تا نصب تموم بشه."
+      ]
+    },
+    {
+      "id": "happ-windows",
+      "platform": "windows",
+      "name": "Happ",
+      "icon": "happ.webp",
+      "github": "Happ-proxy/happ-desktop",
+      "pick": [
+        "^setup-Happ\\.x64\\.exe$"
+      ],
+      "mirror": false,
+      "fits": "ویندوز ۶۴ بیتی",
+      "guide": [
+        "فایل رو دانلود و اجرا کن.",
+        "مرحله‌ها رو با Next جلو برو تا نصب تموم بشه."
+      ]
+    },
+    {
+      "id": "v2rayn",
+      "platform": "windows",
+      "name": "v2rayN",
+      "github": "2dust/v2rayN",
+      "pick": [
+        "^v2rayN-windows-64\\.zip$"
+      ],
+      "mirror": true,
+      "fits": "ویندوز ۶۴ بیتی، بدون نصب",
+      "guide": [
+        "این برنامه نصب نمی‌خواد و داخل یه فایل زیپه.",
+        "روی فایل راست‌کلیک کن و Extract All رو بزن.",
+        "پوشه‌ای که ساخته شد رو باز کن و v2rayN.exe رو اجرا کن. از داخل خود زیپ اجراش نکن."
+      ]
+    }
+  ]
+}

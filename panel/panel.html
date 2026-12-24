@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>پنل مدیریت</title>
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="panel.css">
+<script src="panel.js" defer></script>
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-apps" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><path d="M16.75 13.8v6M13.75 16.8h6"/></symbol>
+  <symbol id="i-texts" viewBox="0 0 24 24"><path d="M20 6H4M20 11H9M20 16H4M20 21h-7" transform="translate(0 -1.5)"/></symbol>
+  <symbol id="i-look" viewBox="0 0 24 24"><path d="M12 3.5c4 4.3 6 7.300 6 10.200a6 6 0 0 1-12 0C6 10.800 8 7.800 12 3.500Z"/><path d="M9.200 14.200a2.900 2.900 0 0 0 2.500 2.700"/></symbol>
+  <symbol id="i-account" viewBox="0 0 24 24"><rect x="5" y="10.500" width="14" height="9.500" rx="2.500"/><path d="M8.500 10.500V8a3.500 3.500 0 0 1 7 0v2.500M12 14v2.500"/></symbol>
+  <symbol id="i-open" viewBox="0 0 24 24"><path d="M10 5H6.500A2.500 2.500 0 0 0 4 7.500v10A2.500 2.500 0 0 0 6.500 20h10a2.500 2.500 0 0 0 2.500-2.500V14M14 4h6v6M20 4l-9 9"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></symbol>
+  <symbol id="i-exit" viewBox="0 0 24 24"><path d="M14 4.500h3.500A2.500 2.500 0 0 1 20 7v10a2.500 2.500 0 0 1-2.500 2.500H14M4 12h10M7.500 8.500 4 12l3.500 3.500"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 14.500 6-6 6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9.500 6 6 6-6"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-sync" viewBox="0 0 24 24"><path d="M19.500 12a7.500 7.500 0 0 1-13.300 4.800M4.500 12a7.500 7.500 0 0 1 13.300-4.800M18.500 3.500v4h-4M5.500 20.500v-4h4"/></symbol>
+</svg>
+<div id="root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="ask"><p></p><div><button type="button" class="btn danger" value="yes"></button><button type="button" class="btn" value="no">نه، برگرد</button></div></dialog>
+<noscript>برای پنل باید جاوااسکریپت مرورگرت روشن باشه.</noscript>
+</body>
+</html>

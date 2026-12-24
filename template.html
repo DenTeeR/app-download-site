@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fa" dir="rtl"{{THEME}}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{NAME}}</title>
+<meta name="description" content="{{LEAD}}">
+<meta name="theme-color" content="#f3f1f8">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+<script src="assets/theme.js?{{STAMP}}"></script>
+<link rel="stylesheet" href="assets/app.css?{{STAMP}}">
+{{COLOR}}
+</head>
+<body>
+<a class="skip" href="#list">رفتن به برنامه‌ها</a>
+<div class="shell">
+  <div class="intro">
+    <div class="bar">
+      <span class="brand">{{NAME}}</span>
+      <button class="theme" type="button" hidden>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+        <span></span>
+      </button>
+    </div>
+    <h1>{{TITLE}}</h1>
+    <p class="lead">{{LEAD}}</p>
+    <nav class="tabs" aria-label="دستگاهت چیه؟">{{TABS}}</nav>
+    <p class="hint" hidden>{{HINT}}</p>
+  </div>
+
+  <main id="list">
+    {{SECTIONS}}
+  </main>
+
+  <footer>
+    <h2>{{FOOTTITLE}}</h2>
+    {{FOOTTEXT}}
+    <p class="quiet">{{CHECKED}} {{SUPPORT}}</p>
+  </footer>
+</div>
+<script src="assets/app.js?{{STAMP}}" defer></script>
+</body>
+</html>
