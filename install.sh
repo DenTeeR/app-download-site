@@ -124,7 +124,7 @@ ReadWritePaths=$WEB $STATE
 [Install]
 WantedBy=multi-user.target
 UNIT
-cat > /usr/local/bin/appsite <<CMD
+cat > /usr/local/bin/appsite.new <<CMD
 #!/bin/sh
 # Shortcuts for the download site.
 as() { runuser -u appsite -- env APPSITE_WEB=$WEB APPSITE_STATE=$STATE PYTHONDONTWRITEBYTECODE=1 python3 "\$@"; }
@@ -132,11 +132,14 @@ as() { runuser -u appsite -- env APPSITE_WEB=$WEB APPSITE_STATE=$STATE PYTHONDON
 case "\$1" in
   password) echo "رمز جدید پنل:"; as $APP/panel.py --new-password ;;
   check)    systemctl start appsite ;;
+  update)   [ -f /opt/appsite-src/get.sh ] || { echo "این نصب از ریپو نبوده. یه بار get.sh رو اجرا کن."; exit 1; }
+            exec bash /opt/appsite-src/get.sh ;;
   log)      journalctl -u appsite -u appsite-panel -n 60 --no-pager ;;
-  *)        echo "appsite password | check | log" ;;
+  *)        echo "appsite password | check | update | log" ;;
 esac
 CMD
-chmod 755 /usr/local/bin/appsite
+chmod 755 /usr/local/bin/appsite.new
+mv /usr/local/bin/appsite.new /usr/local/bin/appsite   # "appsite update" may be what is running now
 
 cat > /etc/systemd/system/appsite.timer <<'UNIT'
 [Unit]
@@ -289,4 +292,5 @@ cat <<INFO
 
 رمز جدید اگه گمش کردی:   sudo appsite password
 گزارش آخرین کارها:        sudo appsite log
+آپدیت سایت از گیت‌هاب:     sudo appsite update
 INFO
